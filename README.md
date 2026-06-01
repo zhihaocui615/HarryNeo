@@ -38,6 +38,6 @@ I am open to research and academic collaboration opportunities in supply chain m
 
 ---
 
-## 📝 Publications (Optional)
+## 📝 Publications
 
 -  Ziyang Wang, Yunpeng Li, Zhihao Cui (Corresponding Author), Weinan Zheng, Ting Wang, A   Machine Learning-Based Study of Credit Risk in Supply Chain Finance of Listed Service-oriented Enterprises in China. Pacific-Basin Finance Journal.
